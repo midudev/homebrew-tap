@@ -1,6 +1,6 @@
 cask "midulive" do
-  version "0.3.0"
-  sha256 "e26cd5c4ce6c58b9b2f068d634b8ae42b6e414098b710e3bf56827278d7b75d5"
+  version "0.4.0"
+  sha256 "b2ac8c368d4353e7614baab9bb2a60e4267e98ebb5fe8963d3072bb64e98b528"
 
   url "https://github.com/midudev/midulive/releases/download/v#{version}/Midulive-#{version}-macos-arm64.zip"
   name "Midulive"
