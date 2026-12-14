@@ -1,8 +1,8 @@
 class Runai < Formula
   desc "Find and run local AI models that fit your hardware"
   homepage "https://canirun.ai/"
-  url "https://github.com/midudev/canirun.ai/releases/download/runai-v0.2.3/runai-source.tar.gz"
-  sha256 "a3dee40cce525f935e874296325889c481494d6f659256a86a7d2aac36e858dd"
+  url "https://github.com/midudev/canirun.ai/releases/download/runai-v0.2.4/runai-source.tar.gz"
+  sha256 "3770a3883c2e72f60b1bd6c55322127754add7d25d8af2b5c12aa28d74de1079"
 
   depends_on "pnpm" => :build
   depends_on "bun"
