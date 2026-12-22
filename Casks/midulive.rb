@@ -1,8 +1,15 @@
 cask "midulive" do
-  version "0.4.0"
-  sha256 "b2ac8c368d4353e7614baab9bb2a60e4267e98ebb5fe8963d3072bb64e98b528"
+  arch arm: "arm64", intel: "x86_64"
 
-  url "https://github.com/midudev/midulive/releases/download/v#{version}/Midulive-#{version}-macos-arm64.zip"
+  version "0.5.0"
+  sha256 arm:   "f0580f93c485455fb6682fee6c5e3e8fd065d5b844030d03853e6d776153c2fb",
+         intel: "8d9f34d36a8f51e8704a736196fd6ce8624812ddec85238b830612840c675618"
+
+  on_intel do
+    caveats "Midulive for Intel Macs is a beta: record a test before going live."
+  end
+
+  url "https://github.com/midudev/midulive/releases/download/v#{version}/Midulive-#{version}-macos-#{arch}.zip"
   name "Midulive"
   desc "Live streaming and recording studio"
   homepage "https://midu.live/"
@@ -12,8 +19,7 @@ cask "midulive" do
     strategy :github_latest
   end
 
-  depends_on arch: :arm64
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "Midulive.app"
 
