@@ -15,9 +15,10 @@ and grants trust to the selected package.
 ### runai
 
 Find and run local AI models that fit your hardware. Both `runai` and `run-ai`
-launch the CLI. On Apple silicon, Homebrew builds a native Metal binding
-for Inkling 2 Mini, Muse Glimmer 1.5 and Qwen4. Other platforms use the
-prebuilt llama.cpp bindings.
+launch the CLI. Homebrew builds the pinned llama.cpp v1.2.0 source on all
+supported platforms, with Metal on Apple silicon. The local API requires
+a bearer key. Restart older servers after upgrading and use
+`OPENAI_API_KEY=$(runai api-key)` with trusted local clients.
 
 ```sh
 runai doctor
