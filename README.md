@@ -14,8 +14,10 @@ and grants trust to the selected package.
 
 ### runai
 
-Find and run local AI models that fit your hardware. The formula installs Bun
-and uses prebuilt llama.cpp bindings. Both `runai` and `run-ai` launch the CLI.
+Find and run local AI models that fit your hardware. Both `runai` and `run-ai`
+launch the CLI. On Apple silicon, Homebrew builds a native Metal binding
+for Inkling 2 Mini, Muse Glimmer 1.5 and Qwen4. Other platforms use the
+prebuilt llama.cpp bindings.
 
 ```sh
 runai doctor
