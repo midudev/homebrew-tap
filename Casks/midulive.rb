@@ -1,9 +1,9 @@
 cask "midulive" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.5.0"
-  sha256 arm:   "f0580f93c485455fb6682fee6c5e3e8fd065d5b844030d03853e6d776153c2fb",
-         intel: "8d9f34d36a8f51e8704a736196fd6ce8624812ddec85238b830612840c675618"
+  version "0.5.1"
+  sha256 arm:   "3cc67bf426662069eb5ea386dfdb0e22d39f1f56cb36bc32aee907a985912a55",
+         intel: "f70f913d974483a9f0ff4f652456ea975d54c08ae3ab23fc72b5761d7ca328c3"
 
   on_intel do
     caveats "Midulive for Intel Macs is a beta: record a test before going live."
