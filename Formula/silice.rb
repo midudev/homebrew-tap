@@ -1,9 +1,9 @@
 class Silice < Formula
   desc "Cut, join and convert video and audio on Apple Silicon"
   homepage "https://github.com/midudev/homebrew-tap#silice"
-  url "https://github.com/midudev/homebrew-tap/releases/download/silice-v0.39.0/silice-0.39.0-macos-arm64.tar.gz"
-  version "0.39.0"
-  sha256 "6e90c3a424113719c022ae7e822cb6ea18ef29e916dfe8361608af8f1adc5567"
+  url "https://github.com/midudev/homebrew-tap/releases/download/silice-v0.40.0/silice-0.40.0-macos-arm64.tar.gz"
+  version "0.40.0"
+  sha256 "c5ff76b3390546bfdba703de00f2b1d290f7386526c45a7ebb6923c586d4ddb2"
 
   livecheck do
     url :stable
