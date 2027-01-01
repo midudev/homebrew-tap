@@ -1,8 +1,8 @@
 class Runai < Formula
   desc "Find and run local AI models that fit your hardware"
   homepage "https://canirun.ai/"
-  url "https://github.com/midudev/canirun.ai/releases/download/runai-v0.3.1/runai-source.tar.gz"
-  sha256 "2c126e88eb6d4b59b988e61fa5476894deb6a952d784143e2b8f3cae8a567b7e"
+  url "https://github.com/midudev/canirun.ai/releases/download/runai-v0.3.2/runai-source.tar.gz"
+  sha256 "54ceaf368c81afca36cd7ff2d3b54bc7e4309537a6c3a3d625dfc353d181c821"
 
   depends_on "cmake" => :build
   depends_on "node" => :build
@@ -32,8 +32,8 @@ class Runai < Formula
   end
 
   resource "llama.cpp" do
-    url "https://github.com/ggml-org/llama.cpp/archive/refs/tags/v1.2.0.tar.gz"
-    sha256 "37b7738ab4410424bc0534720c39b9cfd0157f2ee99f971b2428f512c386f895"
+    url "https://github.com/ggml-org/llama.cpp/archive/refs/tags/v1.3.0.tar.gz"
+    sha256 "dd8df5a3c2ce85d42f6a5fbaedfaac9211916fa39c1ed5b2ddf34bbc6b1f097c"
   end
 
   def install
@@ -41,8 +41,6 @@ class Runai < Formula
     ENV.prepend_path "PATH", libexec/"bin"
 
     # Install only the CLI's dependency graph, with the versions pinned in the lockfile.
-    # The 0.3.1 source ships a pnpm lockfile, which Bun converts without changing versions.
-    system "bun", "install", "--lockfile-only", "--ignore-scripts" unless File.exist?("bun.lock")
     system "bun", "install", "--production", "--ignore-scripts", "--linker", "hoisted",
                   "--filter", "@canirun/runai"
 
@@ -91,7 +89,7 @@ class Runai < Formula
     assert_equal "IQ4_NL", inkling.fetch("quant")
     assert_equal "2026-11", inkling.fetch("releaseDate")
     assert_operator inkling.fetch("intelligenceIndex"), :>, 0
-    assert_match "llama.cpp v1.2.0", shell_output("#{bin}/runai doctor --json")
+    assert_match "llama.cpp v1.3.0", shell_output("#{bin}/runai doctor --json")
     refute_path_exists libexec/"node_modules/@node-llama-cpp"
     refute_path_exists libexec/"node_modules/node-llama-cpp/llama/gitRelease.bundle"
   end

@@ -16,7 +16,7 @@ and grants trust to the selected package.
 ### runai
 
 Find and run local AI models that fit your hardware. Both `runai` and `run-ai`
-launch the CLI. Homebrew builds the pinned llama.cpp v1.2.0 source on all
+launch the CLI. Homebrew builds the pinned llama.cpp v1.3.0 source on all
 supported platforms, with Metal on Apple silicon. The local API requires
 a bearer key. Restart older servers after upgrading and use
 `OPENAI_API_KEY=$(runai api-key)` with trusted local clients.
