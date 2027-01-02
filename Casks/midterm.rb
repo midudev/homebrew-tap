@@ -1,6 +1,6 @@
 cask "midterm" do
-  version "0.4.2"
-  sha256 "ebd5b4b16b608df23bcae1ed21bfdbf13220c6be8f92e8d0b79682a3d8cb8a42"
+  version "0.5.0"
+  sha256 "f4f0db00fe49fe9330ab644972ea79a08e40bb115cfc679d3a3cbbf7c43f3b19"
 
   url "https://github.com/midudev/midterm/releases/download/v#{version}/Midterm-#{version}-macos-arm64.zip"
   name "Midterm"
@@ -13,7 +13,7 @@ cask "midterm" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: :golden_gate
+  depends_on macos: :sequoia
 
   app "Midterm.app"
   binary "#{appdir}/Midterm.app/Contents/MacOS/midterm"
