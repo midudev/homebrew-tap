@@ -1,9 +1,9 @@
 cask "midu-prompt" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.2.0"
-  sha256 arm:   "d94e2af1815de130ca73e44a23ed09224449f84063f43ae5534e195c65257067",
-         intel: "322260c47019e75eadbff8f43848a0804d419a3b800c89bc283ec94a65b1f00c"
+  version "0.2.1"
+  sha256 arm:   "d8fc712e7ae82f764d28db5665e40f9193d4131b41be25a8e938d972f9902d99",
+         intel: "affdfacabff6e8274f88ee03ff3ea3b71c69599568e12ffe89d9585a08a63d4f"
 
   url "https://github.com/midudev/midu-prompt/releases/download/v#{version}/MiduPrompt-#{version}-macos-#{arch}.zip"
   name "MiduPrompt"
